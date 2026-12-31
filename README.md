@@ -4,9 +4,10 @@
 A web-based Hospital Management System developed as a college mini project using Flask and MySQL.
 
 The application simplifies hospital administration by organizing patient records, doctor appointments, treatment details, and billing information through a centralized interface.
+
 ## Live Demo
 
-[View Hospital Management System](https://hospital-management-system-vn98.onrender.com/)
+https://hospital-management-system-vn98.onrender.com/
 
 Note: The application is hosted on Render's free tier and may take a few seconds to load initially.
 
