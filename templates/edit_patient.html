@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Patient</title>
+
+    <style>
+        body {
+            background: linear-gradient(to right, #dbeafe, #f5d0fe);
+            background: #e6f0ff;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+        
+
+        h2 {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        form {
+            width: 300px;
+            margin: 40px auto; /* centers the form */
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 8px 20px rgba(0,0,0,0.1);
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #a78bfa;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #8b5cf6;
+        }
+    </style>
+
+</head>
+<body>
+
+<h2>Edit Patient</h2>
+
+<form action="{{ url_for('update_patient', id=patient[0]) }}" method="POST">
+
+    <input type="text" name="name" value="{{ patient[1] }}" required>
+
+    <input type="number" name="age" value="{{ patient[2] }}" required>
+
+    <input type="text" name="gender" value="{{ patient[3] }}" required>
+
+    <input type="text" name="phone" value="{{ patient[4] }}" required>
+
+    <button type="submit">Update</button>
+
+</form>
+
+</body>
+</html>

@@ -1,0 +1,120 @@
+/* BODY */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #d4fcf7, #f6d1ff);
+    /* background-color: #d4fcf7; */
+    /* background: #e6f0ff; */
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: rgba(255,255,255,0.5);
+    backdrop-filter: blur(10px);
+    color: #444;
+}
+
+/* NAV LINKS */
+nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #ff8fab;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 12px;
+    background: rgba(255,255,255,0.5);
+    margin-top: 20px;
+}
+
+/* CENTER */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+
+/* GLASS CARD */
+.glass {
+    background: rgba(255,255,255,0.6);
+    padding: 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    text-align: center;
+    width: 320px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+/* INPUT FIELDS */
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border: none;
+    border-radius: 10px;
+    background: #fef6ff;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+/* this is to remove num arrows  */
+input[type=number]::-webkit-inner-spin-button {
+    display: none;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #ffcad4;
+    color: #444;
+    font-weight: 600;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff8fab;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* HOME BUTTON CARDS */
+.buttons a {
+    display: block;
+    margin: 10px;
+    padding: 12px;
+    background: #f8edff;
+    text-decoration: none;
+    border-radius: 12px;
+    color: #555;
+    transition: 0.3s;
+}
+
+.buttons a:hover {
+    background: #ffcad4;
+    color: #333;
+}
+
+.msg {
+    background: #d4edda;
+    color: #155724;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}

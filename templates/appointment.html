@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Appointment</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <h2>🏥 Hospital Management</h2>
+        <nav>
+            <a href="{{ url_for('home') }}">Home</a>
+            <a href="{{ url_for('patient') }}">Patient</a>
+            <a href="{{ url_for('appointment') }}">Appointment</a>
+            <a href="{{ url_for('billing') }}">Billing</a>
+            <a href="{{ url_for('treatment') }}">Treatment</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="glass">
+            <h2> Book Appointment</h2>
+            {% with messages = get_flashed_messages() %}
+            {% if messages %}
+            {% for msg in messages %}
+            <p class="msg">{{ msg }}</p>
+            {% endfor %}
+            {% endif %}
+            {% endwith %}
+            <form action="{{ url_for('add_appointment') }}" method="POST">
+
+                
+                <select name="p_id" required>
+                    <option value="">Select Patient</option>
+                    {% for p in patients %}
+                    <option value="{{ p[0] }}">
+                        {{ p[1] }} (ID: {{ p[0] }})
+                    </option>
+                    {% endfor %}
+                </select>
+
+                <select name="d_id" required>
+                    <option value="">Select Doctor</option>
+                    {% for d in doctors %}
+                    <option value="{{ d[0] }}">
+                        {{ d[1] }} (ID: {{ d[0] }})
+                    </option>
+                    {% endfor %}
+                </select>
+                
+
+                <button type="submit">Book</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Hospital System</p>
+    </footer>
+
+</body>
+
+</html>
