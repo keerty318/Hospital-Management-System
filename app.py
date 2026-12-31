@@ -1,3 +1,4 @@
+import certifi
 from flask import Flask, render_template, request, redirect, url_for, flash
 import mysql.connector
 import os
@@ -9,12 +10,19 @@ app = Flask(__name__)
 app.secret_key = os.environ["SECRET_KEY"]
 
 
+
+
+
 def get_db():
     return mysql.connector.connect(
         host=os.getenv("DB_HOST"),
+        port=int(os.getenv("DB_PORT", 4000)),
         user=os.getenv("DB_USER"),
         password=os.getenv("DB_PASSWORD"),
-        database=os.getenv("DB_NAME")
+        database=os.getenv("DB_NAME"),
+        ssl_ca=certifi.where(),
+        ssl_verify_cert=True,
+        ssl_verify_identity=True
     )
 
 #  HOME PAGE
