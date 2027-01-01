@@ -11,6 +11,10 @@ https://hospital-management-system-vn98.onrender.com/
 
 Note: The application is hosted on Render's free tier and may take a few seconds to load initially.
 
+## 🎥 Project Demonstration
+
+🔗 [Watch Hospital Management System Demo](https://drive.google.com/file/d/11_i7P5-BiHgbM0erPkwtBZMx7URwE18G/view?usp=sharing)
+
 ## Deployment
 
 - Frontend: HTML, CSS, JavaScript
